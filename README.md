@@ -33,7 +33,7 @@ Full-stack developer focused on **Java / Spring Boot** backends and **React / Vi
 ## 📌 Featured Projects
 
 - **[`Lead_Flow`](https://github.com/pavan20004/Lead_Flow)** — Full-stack Lead Management CRM with Spring Boot 3 (JWT, RBAC, audit logging), React + Vite + Tailwind CSS, and Docker Compose.
-- **[`Loan_Management_Sysytem`](https://github.com/pavan20004/Loan_Management_Sysytem)** — Full-stack Loan Management application with Java/Spring backend and React frontend.
+- **[`Loan_Management_System`](https://github.com/pavan20004/Loan_Management_System)** — Full-stack Loan Management application with Java/Spring backend and React frontend.
 
 ---
 
